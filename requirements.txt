@@ -1,0 +1,12 @@
+streamlit 
+pandas 
+scikit-learn 
+xgboost 
+matplotlib 
+seaborn
+plotly
+numpy
+shap
+fpdf
+kaleido
+reportlab
